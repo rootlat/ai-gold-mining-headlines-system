@@ -1,0 +1,32 @@
+# FastAPI Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Database & ORM
+sqlalchemy>=2.0,<3.0
+aiomysql==0.2.0
+pymysql==1.1.0
+
+# Data Validation & Serialization
+pydantic>=2.0,<3.0
+pydantic-settings>=2.0
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.1
+python-multipart==0.0.6
+
+# CORS & Middleware
+python-dotenv==1.0.0
+
+# Development & Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Utilities
+requests==2.31.0
+
+# Caching
+redis>=4.0,<5.0
